@@ -85,18 +85,18 @@ async function getJSON(url, file = "prices") {
     f.derniere = Date.now();
     let res;
     try {
-      res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" } });
+      res = await fetch(url, { headers: { "User-Agent": UA, Accept: "application/json" }, signal: AbortSignal.timeout(120000) });
     } catch (e) {
       console.warn(`  réseau (${e.message}), essai ${essai}/4`);
-      await sleep(5000 * essai);
+      if (essai < 4) await sleep(5000 * essai);
       continue;
     }
     if (res.ok) return res.json();
     if (res.status === 404) return null;
     if (res.status === 429 || res.status >= 500) {
-      console.warn(`  HTTP ${res.status} (${file}), pause puis essai ${essai + 1}/4`);
+      console.warn(`  HTTP ${res.status} (${file}), ${essai < 4 ? `pause puis essai ${essai + 1}/4` : "dernière tentative échouée (4/4)"}`);
       if (res.status === 429 && file === "off") f.delai = Math.min(f.delai * 1.5, 30000);
-      await sleep(15000 * essai);
+      if (essai < 4) await sleep(15000 * essai);
       continue;
     }
     throw new Error(`HTTP ${res.status} pour ${url}`);
