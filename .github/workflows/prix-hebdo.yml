@@ -16,8 +16,16 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 24, cache: npm }
       - run: npm install --no-audit --no-fund
-      - name: Relevé des prix (RNM, Open Prices ~40 min, assemblage)
-        run: npm run prix
+      - name: Relevé RNM
+        run: node scripts/rnm.mjs
+      - name: Relevé Open Prices
+        run: |
+          if ! node scripts/openprices.mjs; then
+            echo "::warning::Open Prices en échec, conservation des anciens prix"
+            git restore -- data/sources/openprices-prix.json
+          fi
+      - name: Assemblage des prix
+        run: node scripts/assembler-prix.mjs
       - run: npm run valider
       - name: Publier les nouveaux prix
         id: commit
