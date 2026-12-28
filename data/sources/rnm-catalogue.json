@@ -1,5 +1,5 @@
 {
-  "genere_le": "2026-12-21",
+  "genere_le": "2026-12-28",
   "source": "RNM – FranceAgriMer",
   "source_url": "https://rnm.franceagrimer.fr",
   "licence": "Licence ouverte FranceAgriMer — mention obligatoire de la source (https://www.franceagrimer.fr/La-licence-ouverte)",
@@ -41,7 +41,7 @@
         "libelle": "semaine 51 – 2026"
       },
       "nb_series": 7,
-      "source_brute": "data/sources/raw/rnm/2026-12-21/M2500.html",
+      "source_brute": "data/sources/raw/rnm/2026-12-28/M2500.html",
       "statut": "ok"
     },
     {
@@ -59,7 +59,7 @@
         "libelle": "semaine 51 – 2026"
       },
       "nb_series": 7,
-      "source_brute": "data/sources/raw/rnm/2026-12-21/M2501.html",
+      "source_brute": "data/sources/raw/rnm/2026-12-28/M2501.html",
       "statut": "ok"
     },
     {
@@ -77,7 +77,7 @@
         "libelle": "semaine 51 – 2026"
       },
       "nb_series": 65,
-      "source_brute": "data/sources/raw/rnm/2026-12-21/M2502.html",
+      "source_brute": "data/sources/raw/rnm/2026-12-28/M2502.html",
       "statut": "ok"
     },
     {
@@ -95,7 +95,7 @@
         "libelle": "semaine 51 – 2026"
       },
       "nb_series": 52,
-      "source_brute": "data/sources/raw/rnm/2026-12-21/M2503.html",
+      "source_brute": "data/sources/raw/rnm/2026-12-28/M2503.html",
       "statut": "ok"
     },
     {
@@ -113,7 +113,7 @@
         "libelle": "semaine 51 – 2026"
       },
       "nb_series": 6,
-      "source_brute": "data/sources/raw/rnm/2026-12-21/M2504.html",
+      "source_brute": "data/sources/raw/rnm/2026-12-28/M2504.html",
       "statut": "ok"
     },
     {
@@ -131,7 +131,7 @@
         "libelle": "semaine 51 – 2026"
       },
       "nb_series": 26,
-      "source_brute": "data/sources/raw/rnm/2026-12-21/M3026.html",
+      "source_brute": "data/sources/raw/rnm/2026-12-28/M3026.html",
       "statut": "ok"
     },
     {
@@ -149,7 +149,7 @@
         "libelle": "semaine 51 – 2026"
       },
       "nb_series": 52,
-      "source_brute": "data/sources/raw/rnm/2026-12-21/M3027.html",
+      "source_brute": "data/sources/raw/rnm/2026-12-28/M3027.html",
       "statut": "ok"
     },
     {
@@ -167,7 +167,7 @@
         "libelle": "semaine 51 – 2026"
       },
       "nb_series": 3,
-      "source_brute": "data/sources/raw/rnm/2026-12-21/M3028.html",
+      "source_brute": "data/sources/raw/rnm/2026-12-28/M3028.html",
       "statut": "ok"
     },
     {
@@ -185,7 +185,7 @@
         "libelle": "semaine 51 – 2026"
       },
       "nb_series": 1,
-      "source_brute": "data/sources/raw/rnm/2026-12-21/M3029.html",
+      "source_brute": "data/sources/raw/rnm/2026-12-28/M3029.html",
       "statut": "ok"
     }
   ],

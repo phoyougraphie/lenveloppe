@@ -1,5 +1,5 @@
 {
- "genere_le": "2026-12-21",
+ "genere_le": "2026-12-28",
  "items": {
   "oignon": {
    "unite": "kg",
@@ -111,26 +111,6 @@
    "url": "https://rnm.franceagrimer.fr/prix?CHAMPIGNON-DE-PARIS",
    "observations": null
   },
-  "chou-vert": {
-   "unite": "kg",
-   "premier": null,
-   "moyen": 2.99,
-   "qualite": 4.8,
-   "source": "Open Prices – Open Food Facts (données collaboratives)",
-   "detail": "Chou vert. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois (élargie à 24 mois pour : moyen, qualite, faute de relevés). Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2024-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:cabbages&currency=EUR&date__gte=2024-12-07&duplicate_of__isnull=true&order_by=-date",
-   "observations": {
-    "premier": 5,
-    "moyen": 5,
-    "qualite": 5
-   },
-   "fenetre_mois": {
-    "premier": null,
-    "moyen": 24,
-    "qualite": 24
-   }
-  },
   "brocoli": {
    "unite": "kg",
    "premier": null,
@@ -160,8 +140,8 @@
    "qualite": 3.04,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Betteraves rouges cuites. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois (élargie à 24 mois pour : moyen, qualite, faute de relevés). Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2024-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:cooked-beetroots&currency=EUR&date__gte=2024-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2024-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:cooked-beetroots&currency=EUR&date__gte=2024-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 7,
     "moyen": 7,
@@ -175,17 +155,17 @@
   },
   "courge-butternut": {
    "unite": "kg",
-   "premier": 1.6,
+   "premier": 1.57,
    "moyen": 1.9,
-   "qualite": 2.95,
+   "qualite": 2.79,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Courge butternut. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois (élargie à 24 mois pour : premier, qualite, faute de relevés). Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2024-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:butternut-squashes&currency=EUR&date__gte=2024-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2024-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:butternut-squashes&currency=EUR&date__gte=2024-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 13,
+    "premier": 12,
     "moyen": 6,
-    "qualite": 11
+    "qualite": 9
    },
    "fenetre_mois": {
     "premier": 24,
@@ -222,8 +202,8 @@
    "qualite": null,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Coriandre fraîche. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois (élargie à 24 mois pour : moyen, faute de relevés). Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2024-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:coriander-leaves&currency=EUR&date__gte=2024-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2024-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:coriander-leaves&currency=EUR&date__gte=2024-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 5,
     "moyen": 5,
@@ -242,8 +222,8 @@
    "qualite": 3.65,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Épinards surgelés. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:frozen-spinachs&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:frozen-spinachs&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 22,
     "moyen": 22,
@@ -259,15 +239,15 @@
    "unite": "kg",
    "premier": 1.85,
    "moyen": 2.33,
-   "qualite": 3.4,
+   "qualite": 3.29,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Haricots verts surgelés. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:frozen-green-beans&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:frozen-green-beans&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 24,
     "moyen": 24,
-    "qualite": 5
+    "qualite": 8
    },
    "fenetre_mois": {
     "premier": 12,
@@ -277,15 +257,15 @@
   },
   "petit-pois-surgele": {
    "unite": "kg",
-   "premier": 1.68,
+   "premier": 1.88,
    "moyen": 2.82,
    "qualite": 5.03,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Petits pois surgelés. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois (élargie à 24 mois pour : premier, faute de relevés). Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2024-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:frozen-green-peas&currency=EUR&date__gte=2024-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2024-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:frozen-green-peas&currency=EUR&date__gte=2024-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 10,
+    "premier": 8,
     "moyen": 7,
     "qualite": 8
    },
@@ -302,8 +282,8 @@
    "qualite": 10.9,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Tofu nature. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:plain-tofu&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:plain-tofu&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 9,
     "moyen": 9,
@@ -328,17 +308,17 @@
   },
   "beurre": {
    "unite": "kg",
-   "premier": 10.36,
+   "premier": 10.38,
    "moyen": 11.96,
-   "qualite": 13.98,
+   "qualite": 14.28,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Beurre doux. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:butters&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:butters&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 232,
-    "moyen": 232,
-    "qualite": 42
+    "premier": 243,
+    "moyen": 243,
+    "qualite": 40
    },
    "fenetre_mois": {
     "premier": 12,
@@ -348,16 +328,16 @@
   },
   "creme-fraiche": {
    "unite": "kg",
-   "premier": 4.78,
-   "moyen": 6.98,
+   "premier": 4.84,
+   "moyen": 6.82,
    "qualite": 6.05,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Crème fraîche épaisse. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:fermented-creams&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:fermented-creams&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 78,
-    "moyen": 78,
+    "premier": 88,
+    "moyen": 88,
     "qualite": 14
    },
    "fenetre_mois": {
@@ -379,16 +359,16 @@
   },
   "emmental-rape": {
    "unite": "kg",
-   "premier": 8.25,
-   "moyen": 9.11,
+   "premier": 8.15,
+   "moyen": 9.1,
    "qualite": 15.6,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Emmental râpé. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:grated-emmentaler&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:grated-emmentaler&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 97,
-    "moyen": 97,
+    "premier": 96,
+    "moyen": 96,
     "qualite": 15
    },
    "fenetre_mois": {
@@ -399,16 +379,16 @@
   },
   "parmesan": {
    "unite": "kg",
-   "premier": 24.5,
-   "moyen": 28.15,
+   "premier": 23.83,
+   "moyen": 28.53,
    "qualite": 37.8,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Parmesan (Parmigiano Reggiano). Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:parmigiano-reggiano&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:parmigiano-reggiano&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 33,
-    "moyen": 33,
+    "premier": 32,
+    "moyen": 32,
     "qualite": 7
    },
    "fenetre_mois": {
@@ -431,15 +411,15 @@
   "cuisse-poulet": {
    "unite": "kg",
    "premier": 4.22,
-   "moyen": 4.46,
+   "moyen": 4.23,
    "qualite": null,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Cuisses de poulet. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois (élargie à 24 mois pour : premier, faute de relevés). Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2024-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:chicken-thighs&currency=EUR&date__gte=2024-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2024-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:chicken-thighs&currency=EUR&date__gte=2024-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 15,
-    "moyen": 6,
+    "moyen": 5,
     "qualite": 0
    },
    "fenetre_mois": {
@@ -450,16 +430,16 @@
   },
   "blanc-poulet": {
    "unite": "kg",
-   "premier": 12.3,
-   "moyen": 15.21,
+   "premier": 12.4,
+   "moyen": 15.22,
    "qualite": null,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Filets de poulet. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:chicken-breasts&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:chicken-breasts&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 20,
-    "moyen": 20,
+    "premier": 23,
+    "moyen": 23,
     "qualite": 0
    },
    "fenetre_mois": {
@@ -475,8 +455,8 @@
    "qualite": null,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Saucisses de Toulouse. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:toulouse-sausages&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:toulouse-sausages&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 16,
     "moyen": 16,
@@ -491,16 +471,16 @@
   "lardon": {
    "unite": "kg",
    "premier": 9.2,
-   "moyen": 10.77,
-   "qualite": 17.4,
+   "moyen": 10.8,
+   "qualite": 16.07,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Lardons. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:lardons&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:lardons&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 78,
-    "moyen": 78,
-    "qualite": 16
+    "premier": 79,
+    "moyen": 79,
+    "qualite": 17
    },
    "fenetre_mois": {
     "premier": 12,
@@ -526,8 +506,8 @@
    "qualite": null,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Filets de poisson blanc surgelés (nature). Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:frozen-fishes&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:frozen-fishes&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 28,
     "moyen": 28,
@@ -542,16 +522,16 @@
   "lentille-corail": {
    "unite": "kg",
    "premier": 3.44,
-   "moyen": 4.4,
-   "qualite": 5.82,
+   "moyen": 4.54,
+   "qualite": 6.06,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Lentilles corail. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:red-lentils&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:red-lentils&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 15,
-    "moyen": 15,
-    "qualite": 11
+    "premier": 16,
+    "moyen": 16,
+    "qualite": 12
    },
    "fenetre_mois": {
     "premier": 12,
@@ -561,17 +541,17 @@
   },
   "lentille-verte": {
    "unite": "kg",
-   "premier": 3.31,
-   "moyen": 3.58,
-   "qualite": 6.33,
+   "premier": 3.32,
+   "moyen": 3.76,
+   "qualite": 6.4,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Lentilles vertes. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:green-lentils&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:green-lentils&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 35,
-    "moyen": 35,
-    "qualite": 24
+    "premier": 37,
+    "moyen": 37,
+    "qualite": 25
    },
    "fenetre_mois": {
     "premier": 12,
@@ -583,15 +563,15 @@
    "unite": "kg",
    "premier": 2.21,
    "moyen": 2.55,
-   "qualite": 5.11,
+   "qualite": 5.6,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Pois cassés. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:dried-split-peas&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:dried-split-peas&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 16,
     "moyen": 16,
-    "qualite": 6
+    "qualite": 7
    },
    "fenetre_mois": {
     "premier": 12,
@@ -603,15 +583,15 @@
    "unite": "kg",
    "premier": 3.9,
    "moyen": 5.51,
-   "qualite": 7.7,
+   "qualite": 7.8,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Haricots blancs secs. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:white-beans&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:white-beans&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 30,
     "moyen": 30,
-    "qualite": 7
+    "qualite": 8
    },
    "fenetre_mois": {
     "premier": 12,
@@ -626,8 +606,8 @@
    "qualite": 7.71,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Haricots blancs en conserve (au naturel). Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:canned-white-common-beans&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:canned-white-common-beans&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 24,
     "moyen": 24,
@@ -646,12 +626,12 @@
    "qualite": 8.76,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Haricots rouges en conserve. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:canned-red-kidney-beans&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:canned-red-kidney-beans&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 43,
-    "moyen": 43,
-    "qualite": 9
+    "premier": 41,
+    "moyen": 41,
+    "qualite": 11
    },
    "fenetre_mois": {
     "premier": 12,
@@ -661,17 +641,17 @@
   },
   "pois-chiche-conserve": {
    "unite": "kg",
-   "premier": 2.33,
+   "premier": 2.47,
    "moyen": 3.53,
-   "qualite": 8.94,
+   "qualite": 9.28,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Pois chiches en conserve. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:canned-chickpeas&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:canned-chickpeas&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 57,
     "moyen": 57,
-    "qualite": 33
+    "qualite": 37
    },
    "fenetre_mois": {
     "premier": 12,
@@ -681,17 +661,17 @@
   },
   "riz-blanc": {
    "unite": "kg",
-   "premier": 2.28,
-   "moyen": 2.98,
-   "qualite": 5.57,
+   "premier": 2.29,
+   "moyen": 2.99,
+   "qualite": 5.7,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Riz blanc (long grain, non parfumé). Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:rices&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:rices&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 114,
-    "moyen": 114,
-    "qualite": 18
+    "premier": 113,
+    "moyen": 113,
+    "qualite": 21
    },
    "fenetre_mois": {
     "premier": 12,
@@ -702,16 +682,16 @@
   "pates": {
    "unite": "kg",
    "premier": 1.94,
-   "moyen": 2.52,
+   "moyen": 2.54,
    "qualite": 3.9,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Pâtes sèches de blé dur. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:dry-pastas&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:dry-pastas&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 571,
-    "moyen": 571,
-    "qualite": 111
+    "premier": 549,
+    "moyen": 549,
+    "qualite": 116
    },
    "fenetre_mois": {
     "premier": 12,
@@ -721,17 +701,17 @@
   },
   "pates-sans-gluten": {
    "unite": "kg",
-   "premier": 4.82,
-   "moyen": 4.95,
-   "qualite": 11.9,
+   "premier": 4.88,
+   "moyen": 5.08,
+   "qualite": 13,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Pâtes sèches sans gluten. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois (élargie à 24 mois pour : qualite, faute de relevés). Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2024-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:dry-pastas&currency=EUR&date__gte=2024-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2024-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:dry-pastas&currency=EUR&date__gte=2024-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 13,
-    "moyen": 13,
-    "qualite": 7
+    "premier": 12,
+    "moyen": 12,
+    "qualite": 9
    },
    "fenetre_mois": {
     "premier": 12,
@@ -743,20 +723,20 @@
    "unite": "kg",
    "premier": 2.64,
    "moyen": 3.16,
-   "qualite": 7.32,
+   "qualite": null,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
-   "detail": "Feuilles de lasagne sèches. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois (élargie à 24 mois pour : qualite, faute de relevés). Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2024-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:lasagna-sheets&currency=EUR&date__gte=2024-12-07&duplicate_of__isnull=true&order_by=-date",
+   "detail": "Feuilles de lasagne sèches. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:lasagna-sheets&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 17,
     "moyen": 17,
-    "qualite": 6
+    "qualite": 4
    },
    "fenetre_mois": {
     "premier": 12,
     "moyen": 12,
-    "qualite": 24
+    "qualite": null
    }
   },
   "semoule": {
@@ -766,8 +746,8 @@
    "qualite": 4.99,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Semoule de blé dur (couscous). Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:durum-wheat-semolinas&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:durum-wheat-semolinas&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 122,
     "moyen": 122,
@@ -781,16 +761,16 @@
   },
   "tortilla-ble": {
    "unite": "kg",
-   "premier": 6.29,
-   "moyen": 8.17,
+   "premier": 6.08,
+   "moyen": 7.82,
    "qualite": null,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Tortillas de blé (wraps). Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:flatbreads&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:flatbreads&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 36,
-    "moyen": 36,
+    "premier": 33,
+    "moyen": 33,
     "qualite": 4
    },
    "fenetre_mois": {
@@ -806,8 +786,8 @@
    "qualite": 6.4,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Baguette. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:baguettes&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:baguettes&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 44,
     "moyen": 44,
@@ -821,16 +801,16 @@
   },
   "farine-ble": {
    "unite": "kg",
-   "premier": 0.91,
-   "moyen": 1.29,
-   "qualite": 2.02,
+   "premier": 0.96,
+   "moyen": 1.3,
+   "qualite": 2.01,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Farine de blé (T45 à T65). Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:wheat-flours&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:wheat-flours&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 63,
-    "moyen": 63,
+    "premier": 66,
+    "moyen": 66,
     "qualite": 37
    },
    "fenetre_mois": {
@@ -846,8 +826,8 @@
    "qualite": 13.75,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Fécule de maïs. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois (élargie à 24 mois pour : qualite, faute de relevés). Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2024-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:corn-starch&currency=EUR&date__gte=2024-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2024-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:corn-starch&currency=EUR&date__gte=2024-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 13,
     "moyen": 13,
@@ -861,17 +841,17 @@
   },
   "tomate-concassee-conserve": {
    "unite": "kg",
-   "premier": 2.35,
-   "moyen": 3.34,
-   "qualite": 4.95,
+   "premier": 2.47,
+   "moyen": 3.36,
+   "qualite": 5.14,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Tomates en conserve (pelées, concassées, pulpe). Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:canned-tomatoes&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:canned-tomatoes&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 62,
-    "moyen": 62,
-    "qualite": 32
+    "premier": 60,
+    "moyen": 60,
+    "qualite": 34
    },
    "fenetre_mois": {
     "premier": 12,
@@ -881,16 +861,16 @@
   },
   "concentre-tomate": {
    "unite": "kg",
-   "premier": 5.56,
-   "moyen": 7.95,
+   "premier": 5.64,
+   "moyen": 7.61,
    "qualite": 11.84,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Concentré de tomates. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:tomato-pastes&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:tomato-pastes&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 51,
-    "moyen": 51,
+    "premier": 48,
+    "moyen": 48,
     "qualite": 11
    },
    "fenetre_mois": {
@@ -906,8 +886,8 @@
    "qualite": 10.2,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Lait de coco. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:coconut-milks-and-creams&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:coconut-milks-and-creams&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 7,
     "moyen": 5,
@@ -921,17 +901,17 @@
   },
   "mais-conserve": {
    "unite": "kg",
-   "premier": 3.62,
+   "premier": 3.52,
    "moyen": 4.4,
-   "qualite": 7.01,
+   "qualite": 6.61,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Maïs doux en conserve. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:canned-sweet-corn&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:canned-sweet-corn&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 75,
-    "moyen": 75,
-    "qualite": 28
+    "premier": 82,
+    "moyen": 82,
+    "qualite": 32
    },
    "fenetre_mois": {
     "premier": 12,
@@ -941,17 +921,17 @@
   },
   "olive-noire": {
    "unite": "kg",
-   "premier": 7.36,
-   "moyen": 11.95,
-   "qualite": 12.45,
+   "premier": 7.32,
+   "moyen": 11.98,
+   "qualite": 14.4,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Olives noires. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:black-olives&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:black-olives&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 59,
-    "moyen": 59,
-    "qualite": 7
+    "premier": 62,
+    "moyen": 62,
+    "qualite": 9
    },
    "fenetre_mois": {
     "premier": 12,
@@ -961,17 +941,17 @@
   },
   "thon-conserve": {
    "unite": "kg",
-   "premier": 13.54,
+   "premier": 13.53,
    "moyen": 18.04,
-   "qualite": 27.88,
+   "qualite": 27.29,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Thon au naturel en conserve. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:tunas-in-brine&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:tunas-in-brine&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 134,
     "moyen": 134,
-    "qualite": 5
+    "qualite": 6
    },
    "fenetre_mois": {
     "premier": 12,
@@ -981,16 +961,16 @@
   },
   "sardine-conserve": {
    "unite": "kg",
-   "premier": 12.26,
+   "premier": 12.31,
    "moyen": 13.26,
    "qualite": null,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Sardines à la tomate en conserve. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:sardines-in-tomato-sauce&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:sardines-in-tomato-sauce&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 31,
-    "moyen": 31,
+    "premier": 32,
+    "moyen": 32,
     "qualite": 3
    },
    "fenetre_mois": {
@@ -1006,12 +986,12 @@
    "qualite": 5,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Crème de soja (cuisine). Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:soy-based-creams-for-cooking&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:soy-based-creams-for-cooking&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 3,
     "moyen": 3,
-    "qualite": 33
+    "qualite": 34
    },
    "fenetre_mois": {
     "premier": null,
@@ -1021,16 +1001,16 @@
   },
   "boisson-soja": {
    "unite": "l",
-   "premier": 1.28,
-   "moyen": 1.9,
-   "qualite": 1.41,
+   "premier": 1.37,
+   "moyen": 1.75,
+   "qualite": 1.45,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Boisson au soja nature. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:soy-based-drinks&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:soy-based-drinks&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 24,
-    "moyen": 24,
+    "premier": 27,
+    "moyen": 27,
     "qualite": 39
    },
    "fenetre_mois": {
@@ -1041,17 +1021,17 @@
   },
   "cacahuete": {
    "unite": "kg",
-   "premier": 5.93,
-   "moyen": 7.76,
-   "qualite": 17.6,
+   "premier": 5.67,
+   "moyen": 7.8,
+   "qualite": 12.98,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Cacahuètes. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois (élargie à 24 mois pour : qualite, faute de relevés). Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2024-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:peanuts&currency=EUR&date__gte=2024-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2024-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:peanuts&currency=EUR&date__gte=2024-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
-    "premier": 65,
-    "moyen": 65,
-    "qualite": 6
+    "premier": 59,
+    "moyen": 59,
+    "qualite": 5
    },
    "fenetre_mois": {
     "premier": 12,
@@ -1061,13 +1041,13 @@
   },
   "moutarde": {
    "unite": "kg",
-   "premier": 3.55,
+   "premier": 3.53,
    "moyen": 6.54,
    "qualite": 9.89,
    "source": "Open Prices – Open Food Facts (données collaboratives)",
    "detail": "Moutarde de Dijon. Calculé sur des relevés de prix saisis par des bénévoles en magasin, France, hors promotions, au plus 3 relevés par produit : moyen = médiane des produits non bio, premier = 1er quartile des produits non bio, qualite = médiane des produits bio. Fenêtre 12 mois. Niveau non publié sous 5 relevés (8 pour premier).",
-   "periode": "2025-12-07 – 2026-12-07",
-   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:dijon-mustards&currency=EUR&date__gte=2025-12-07&duplicate_of__isnull=true&order_by=-date",
+   "periode": "2025-12-28 – 2026-12-28",
+   "url": "https://prices.openfoodfacts.org/api/v1/prices?type=PRODUCT&product__categories_tags__contains=en:dijon-mustards&currency=EUR&date__gte=2025-12-28&duplicate_of__isnull=true&order_by=-date",
    "observations": {
     "premier": 111,
     "moyen": 111,
